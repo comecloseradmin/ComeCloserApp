@@ -171,40 +171,59 @@
 
 <main>
   <h1>Privacy Policy</h1>
-  <p class="effective-date">Effective date: January 1, 2025</p>
+  <p class="effective-date">Effective date: November 5, 2026</p>
 
   <div class="summary-card">
-    <p><strong>The short version:</strong> ComeCloser does not collect, store, or transmit any personal data. Everything the app does happens entirely on your device. We don't know who you are and we don't want to.</p>
+    <p><strong>The short version:</strong> ComeCloser does not collect or transmit any personal data. Your photos, video, and location are processed entirely on your device. We don't know who you are and we don't want to.</p>
   </div>
 
   <section>
     <h2>Who we are</h2>
-    <p>ComeCloser is developed and published by Perception Labs LLC, a Colorado limited liability company. This privacy policy describes how the ComeCloser iOS application handles information.</p>
+    <p>ComeCloser is developed and published by Perception Labs LLC, a Colorado limited liability company. This privacy policy describes how the ComeCloser iOS and iPadOS application handles information.</p>
   </section>
 
   <section>
     <h2>Data we do not collect</h2>
     <p>ComeCloser does not collect, transmit, or store any of the following:</p>
     <ul>
-      <li>Photos or camera imagery</li>
+      <li>Photos or video</li>
       <li>Location data</li>
       <li>Device identifiers or advertising identifiers</li>
       <li>Usage analytics or crash data</li>
       <li>Your name, email address, or any contact information</li>
       <li>Any other personally identifiable information</li>
     </ul>
-    <p>The app does not connect to any external server. There is no account system, no sign-in, and no cloud component of any kind.</p>
+    <p>The app does not connect to any external server, with one exception: it talks to Apple's App Store to process and verify purchases (see the Purchases section below). There is no account system, no sign-in, and no cloud component of any kind.</p>
   </section>
 
   <section>
-    <h2>Camera and sensor access</h2>
-    <p>ComeCloser requests access to your device camera and motion sensors (gyroscope and accelerometer) to operate its core functionality. This data is processed entirely on your device in real time and is never stored beyond the active session or transmitted anywhere. Camera access is used solely to display and capture the live warped preview. Motion data is used solely for horizon detection.</p>
-    <p>You may revoke camera or motion permissions at any time in iOS Settings. The app requires camera access to function.</p>
+    <h2>What the app accesses on your device, and why</h2>
+    <p>ComeCloser asks for a handful of iOS permissions so it can function as a camera. Everything the app does with these is handled on your device in real time. Nothing is sent to us, and nothing is uploaded anywhere.</p>
+    <ul>
+      <li><strong>Camera</strong> — used for the live preview and to capture photos and video.</li>
+      <li><strong>Microphone</strong> — used only while you are recording a video, to capture sound along with the picture.</li>
+      <li><strong>Motion</strong> (gyroscope and accelerometer) — used for horizon detection and camera orientation.</li>
+      <li><strong>Location</strong> (optional) — if you grant it, GPS coordinates are written into the EXIF metadata of photos you take, the same way the built-in Camera app does it. We never see this data; it lives in your photos. If you share a photo with location, the location travels with the file unless you strip it on export.</li>
+      <li><strong>Photo Library</strong> — used to save your finished photos and to display a thumbnail of your most recent one inside the app.</li>
+      <li><strong>Notifications</strong> (optional) — if you start a free trial and allow notifications, ComeCloser schedules a single local reminder on your device for the day before the trial renews. There is no push server; we send nothing from our side.</li>
+    </ul>
+    <p>You can change or revoke any of these permissions at any time in iOS Settings. The app requires camera access to function; the rest are optional and the app degrades gracefully when they are denied.</p>
+  </section>
+
+  <section>
+    <h2>Purchases</h2>
+    <p>ComeCloser Pro is sold as an annual auto-renewing subscription with a free trial, or as a one-time lifetime purchase. Purchases are processed entirely by Apple through the App Store. We never see your name, Apple ID, email address, billing address, or payment details.</p>
+    <p>Behind the scenes the app uses Apple's StoreKit framework to verify your purchase status directly on your device, so Pro features unlock without us having to know anything about you. Apple's handling of the transaction is covered by Apple's privacy policy.</p>
   </section>
 
   <section>
     <h2>Third-party SDKs and analytics</h2>
     <p>ComeCloser does not integrate any third-party analytics, advertising, tracking, or crash-reporting SDKs. No third party receives any data derived from your use of this app.</p>
+  </section>
+
+  <section>
+    <h2>Contacting us</h2>
+    <p>Our support form is hosted by Google Forms. If you choose to contact us through it, Google receives and stores what you submit — typically your email address and the message you write — on our behalf, and we receive the responses. We use what you send only to reply to you and to improve the app. We do not add you to a mailing list, and we do not share your message with anyone else. Google's handling of the data in transit is covered by Google's privacy policy.</p>
   </section>
 
   <section>
